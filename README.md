@@ -77,8 +77,8 @@ Currently, I'm shipping core modules of **8StarOS**, a multi-tenant retail opera
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Haideralimehdi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Haider Ali Mehdi's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haideralimehdi&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Haideralimehdi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Haider Ali Mehdi's GitHub stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Haideralimehdi&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used languages" />
 
 </div>
 
